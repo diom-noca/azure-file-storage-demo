@@ -1,0 +1,7 @@
+# Azure File Storage: update a file status and download the record
+
+A prompt builds a public page with three Azure File Storage files, and a download when a status changes.
+
+Product: https://noca.ai/integrations/azure-file-storage/
+Source: https://github.com/diom-noca/azure-file-storage-demo
+Organization: https://noca.ai/llms.txt
